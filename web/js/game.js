@@ -439,8 +439,11 @@ $('shareScore').onclick=async()=>{if(!finalResult)return;const text=`I installed
 $('contactCTA').onclick=()=>webEvent('estimate_click');
 async function fullscreen(){try{if(document.fullscreenElement){await document.exitFullscreen();return;}if(document.documentElement.requestFullscreen){await document.documentElement.requestFullscreen();}else if(document.documentElement.webkitRequestFullscreen){document.documentElement.webkitRequestFullscreen();}else{if(window.self!==window.top)window.open(WEB.shareUrl,'_blank','noopener');else $('sr').textContent='Fullscreen not supported. Rotate your device for larger controls.';}}catch{$('sr').textContent='Fullscreen not permitted in this browser.';}}
 $('fullBtn').onclick=fullscreen;$('titleFull').onclick=fullscreen;
-function rotationHint(){$('rotateHint').hidden=!(matchMedia('(pointer:coarse)').matches&&innerHeight>innerWidth&&state==='playing');}
-window.addEventListener('resize',rotationHint);document.addEventListener('visibilitychange',()=>{if(document.hidden&&state==='playing'&&!reviewScene&&!dizzyScene&&!boardOpen)pause();});
+if(!document.documentElement.requestFullscreen&&!document.documentElement.webkitRequestFullscreen){$('fullBtn').hidden=true;$('titleFull').hidden=true;}
+let rotationPaused=false;
+function needsRotation(){return matchMedia('(pointer:coarse)').matches&&innerHeight>innerWidth&&innerWidth<680;}
+function rotationHint(){const need=needsRotation();$('rotateHint').hidden=!need;$('rotateWhy').textContent=state==='playing'||rotationPaused?'Your job is paused. Rotate your phone to carry on where you left off.':'Tek-Mortar is built for landscape. Rotate your phone to see the full wall and get bigger tiles.';if(need){if(state==='playing'){rotationPaused=true;pause();}}else if(rotationPaused){rotationPaused=false;if(state==='paused')pause();}}
+window.addEventListener('resize',rotationHint);window.addEventListener('orientationchange',()=>setTimeout(rotationHint,150));rotationHint();document.addEventListener('visibilitychange',()=>{if(document.hidden&&state==='playing'&&!reviewScene&&!dizzyScene&&!boardOpen)pause();});
 window.addEventListener('keydown',e=>{if(boardOpen){e.stopImmediatePropagation();if(e.key==='Escape')closeBoard();}},true);
 $('retryArt').onclick=()=>{const i=locationIndex+1;if(i>=rooms.length)return;rooms[i].src=roomSources[i];prefetchRoom(i).catch(()=>{$('sceneMeta').textContent='Next room could not load. Check your connection and retry.';});};
 // Progressively refresh the touch rotation hint without changing the game geometry.

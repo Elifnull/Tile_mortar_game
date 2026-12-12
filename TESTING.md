@@ -15,3 +15,28 @@
 - `npm run build` passed after the rename: `node --check web/js/game.js` clean, 4 of 4 leaderboard tests passing against the in-memory storage mock.
 - Still unverified, unchanged by the rename: real Netlify bundling, live Blobs persistence, rate-limit enforcement under the account plan, deployed end-to-end gameplay, and cross-browser and real-device testing.
 - Because the `localStorage` keys and the Blobs store name changed, any personal bests, achievements or leaderboard entries recorded under the old names are not carried over. Nothing had been deployed, so there was no live data to migrate.
+
+## Mobile verification (2026-12-12)
+
+Tested in headless Chrome with touch emulation, `is_mobile`, and device pixel ratio 2–3, at six viewports. Touch input (tap to select, tap/drag to place) works throughout; no JavaScript errors and no horizontal overflow in any case.
+
+| Viewport | CSS px | Canvas | Tile | Landscape gate |
+| --- | --- | --- | --- | --- |
+| iPhone portrait | 393×852 | 393×221 | 23px | shown |
+| iPhone landscape | 852×393 | 698×393 | 41px | hidden |
+| Pixel portrait | 412×915 | 412×232 | 24px | shown |
+| iPhone SE landscape | 667×375 | 666×375 | 39px | hidden |
+| iPad portrait | 768×1024 | 768×432 | 45px | hidden |
+| iPad landscape | 1024×768 | 1024×577 | 60px | hidden |
+
+Findings and changes:
+
+- Phone portrait was unplayable: the game rendered as a 221px-tall letterbox strip using about a quarter of the screen, with 23px tiles. The old rotate hint was a small toast pinned to the bottom that covered the tile tray and the repair tools it referred to, and the run timer kept counting down while the player could not reasonably play. The portrait title screen also had overlapping copy and colliding buttons.
+- Phone portrait is now gated by a full-viewport overlay prompting the player to rotate. A run in progress is paused on entering portrait and resumed automatically on returning to landscape; a run the player paused themselves stays paused. Verified as a round trip: playing → portrait gives state `paused` with the overlay shown → landscape returns to state `playing` with the overlay hidden.
+- The gate is deliberately scoped to coarse-pointer devices in portrait under 680 CSS px wide, so tablets are not blocked. iPad portrait renders 45px tiles and stays playable.
+- During development the overlay inherited `transform:translateX(-50%)` from the superseded toast rule and sat half off-screen at x=-196. Fixed by resetting the transform; the overlay's bounding rect now matches the viewport exactly at [0, 0, 393, 852].
+- The rotate icon is an inline SVG rather than a text glyph, which would have risked a missing-glyph box on iOS.
+- The fullscreen button is hidden where neither `requestFullscreen` nor `webkitRequestFullscreen` exists, so iPhone Safari does not show a dead control. The existing graceful fallback message is unchanged.
+- `touch-action:manipulation` was added to the interface buttons to suppress double-tap zoom delay.
+- Audio needed no change: the AudioContext is created lazily inside `unlockAudio()` on the first sound, which is triggered from a user gesture, and is resumed when suspended. This satisfies iOS autoplay restrictions.
+- Not covered by emulation and still worth checking on hardware: real iOS Safari and Android Chrome, the browser chrome's effect on available height in landscape, home-indicator and notch safe areas, and actual touch accuracy on 39–41px tiles.
