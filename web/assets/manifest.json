@@ -1,0 +1,555 @@
+[
+  {
+    "path": "assets/ui/title-art-ce73d6e2e309.gif",
+    "bytes": 328203,
+    "width": 362,
+    "height": 381,
+    "frames": 12
+  },
+  {
+    "path": "assets/ui/title-72a167902d26.webp",
+    "bytes": 497092,
+    "width": 1920,
+    "height": 1080,
+    "frames": 1
+  },
+  {
+    "path": "assets/ui/title-339fedcab727.webp",
+    "bytes": 2524,
+    "width": 86,
+    "height": 84,
+    "frames": 1
+  },
+  {
+    "path": "assets/ui/title-64c4a7174e82.webp",
+    "bytes": 2514,
+    "width": 89,
+    "height": 84,
+    "frames": 1
+  },
+  {
+    "path": "assets/ui/title-5e6d611a711d.webp",
+    "bytes": 2876,
+    "width": 88,
+    "height": 84,
+    "frames": 1
+  },
+  {
+    "path": "assets/ui/title-517dd8790c90.webp",
+    "bytes": 2806,
+    "width": 88,
+    "height": 88,
+    "frames": 1
+  },
+  {
+    "path": "assets/ui/title-4aeb128d2567.webp",
+    "bytes": 3302,
+    "width": 88,
+    "height": 88,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/art-d77c8d4630c2.webp",
+    "bytes": 330226,
+    "width": 1648,
+    "height": 928,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/art-d3b468016cb2.webp",
+    "bytes": 311622,
+    "width": 1648,
+    "height": 928,
+    "frames": 1
+  },
+  {
+    "path": "assets/tiles/art-17239282a39c.webp",
+    "bytes": 3786,
+    "width": 235,
+    "height": 72,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/art-d58fe35a7e1f.webp",
+    "bytes": 16746,
+    "width": 220,
+    "height": 391,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/art-2a8b3dec8f5e.webp",
+    "bytes": 10212,
+    "width": 317,
+    "height": 153,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/art-2e31db68c32e.webp",
+    "bytes": 11326,
+    "width": 273,
+    "height": 155,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/art-ddfcf0c63405.webp",
+    "bytes": 7762,
+    "width": 188,
+    "height": 272,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/art-056e738714f2.webp",
+    "bytes": 7760,
+    "width": 188,
+    "height": 272,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/art-5e9db2549d18.webp",
+    "bytes": 8046,
+    "width": 188,
+    "height": 272,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/art-b02393dca1bf.webp",
+    "bytes": 7768,
+    "width": 188,
+    "height": 272,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/art-b41473b4d901.webp",
+    "bytes": 7576,
+    "width": 188,
+    "height": 272,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/art-27364769e24b.webp",
+    "bytes": 7476,
+    "width": 188,
+    "height": 272,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/art-0e3cc0850ee7.webp",
+    "bytes": 6062,
+    "width": 188,
+    "height": 272,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/art-5ca8276c79cf.webp",
+    "bytes": 5380,
+    "width": 188,
+    "height": 272,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/art-2ef73a7af6f8.webp",
+    "bytes": 15390,
+    "width": 243,
+    "height": 395,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/art-514f29473c17.webp",
+    "bytes": 16218,
+    "width": 243,
+    "height": 395,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/art-26eb63ec731d.webp",
+    "bytes": 16642,
+    "width": 243,
+    "height": 395,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/art-241c838b357c.webp",
+    "bytes": 17236,
+    "width": 243,
+    "height": 395,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/art-75d80503dacc.webp",
+    "bytes": 18994,
+    "width": 243,
+    "height": 395,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/art-4220f52c73b1.webp",
+    "bytes": 18150,
+    "width": 243,
+    "height": 395,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/art-16048e567912.webp",
+    "bytes": 17118,
+    "width": 243,
+    "height": 395,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/art-911521927d77.webp",
+    "bytes": 15546,
+    "width": 243,
+    "height": 395,
+    "frames": 1
+  },
+  {
+    "path": "assets/tools/equipment-fffb28c0590b.webp",
+    "bytes": 4930,
+    "width": 145,
+    "height": 133,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/anim-7d206c13c086.webp",
+    "bytes": 201360,
+    "width": 1772,
+    "height": 886,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/anim-9340af173997.webp",
+    "bytes": 201532,
+    "width": 1772,
+    "height": 886,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/anim-752e24f4de3e.webp",
+    "bytes": 201998,
+    "width": 1772,
+    "height": 886,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/anim-71021f5a6fbb.webp",
+    "bytes": 202120,
+    "width": 1772,
+    "height": 886,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/anim-0a118741f35e.webp",
+    "bytes": 203132,
+    "width": 1772,
+    "height": 886,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/anim-57ad940bb8c5.webp",
+    "bytes": 193456,
+    "width": 1772,
+    "height": 886,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/anim-75179e79307f.webp",
+    "bytes": 192528,
+    "width": 1772,
+    "height": 886,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/anim-5c8e6bc93ae5.webp",
+    "bytes": 193310,
+    "width": 1772,
+    "height": 886,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/anim-3ac2a2109e72.webp",
+    "bytes": 195366,
+    "width": 1772,
+    "height": 886,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/anim-ee4ffabfb04a.webp",
+    "bytes": 195190,
+    "width": 1772,
+    "height": 886,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/anim-da213b566d29.webp",
+    "bytes": 197380,
+    "width": 1772,
+    "height": 886,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/anim-b3a50cdedbf5.webp",
+    "bytes": 188418,
+    "width": 1772,
+    "height": 886,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/anim-1dc699ccd595.webp",
+    "bytes": 205302,
+    "width": 1772,
+    "height": 886,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/anim-c93cd7315133.webp",
+    "bytes": 205640,
+    "width": 1772,
+    "height": 886,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/anim-025204e7aaf6.webp",
+    "bytes": 206548,
+    "width": 1772,
+    "height": 886,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/anim-fef5a7052861.webp",
+    "bytes": 206514,
+    "width": 1772,
+    "height": 886,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/anim-d9e13289b9ad.webp",
+    "bytes": 208458,
+    "width": 1772,
+    "height": 886,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/anim-c5dfa39a3c77.webp",
+    "bytes": 200304,
+    "width": 1772,
+    "height": 886,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/anim-284bb1616dbb.webp",
+    "bytes": 192188,
+    "width": 1772,
+    "height": 886,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/anim-14b85946c7ae.webp",
+    "bytes": 192158,
+    "width": 1772,
+    "height": 886,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/anim-f3534c687440.webp",
+    "bytes": 192730,
+    "width": 1772,
+    "height": 886,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/anim-9919d6d6b70c.webp",
+    "bytes": 192656,
+    "width": 1772,
+    "height": 886,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/anim-714330e2163b.webp",
+    "bytes": 187844,
+    "width": 1772,
+    "height": 886,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/anim-1b1bff103879.webp",
+    "bytes": 182174,
+    "width": 1772,
+    "height": 886,
+    "frames": 1
+  },
+  {
+    "path": "assets/tools/equipment-293afebdd5b9.webp",
+    "bytes": 145630,
+    "width": 1772,
+    "height": 886,
+    "frames": 1
+  },
+  {
+    "path": "assets/tools/equipment-23258ccf92cb.webp",
+    "bytes": 142054,
+    "width": 1772,
+    "height": 886,
+    "frames": 1
+  },
+  {
+    "path": "assets/tools/equipment-1d8131ee8992.webp",
+    "bytes": 210972,
+    "width": 1772,
+    "height": 886,
+    "frames": 1
+  },
+  {
+    "path": "assets/tools/equipment-29aa3ad44f68.webp",
+    "bytes": 225458,
+    "width": 1772,
+    "height": 886,
+    "frames": 1
+  },
+  {
+    "path": "assets/tools/equipment-fc0355fae1bd.webp",
+    "bytes": 81654,
+    "width": 1004,
+    "height": 638,
+    "frames": 1
+  },
+  {
+    "path": "assets/tools/equipment-04474f89e49c.webp",
+    "bytes": 189046,
+    "width": 1772,
+    "height": 886,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/scene-87a6bb4ff801.gif",
+    "bytes": 334520,
+    "width": 362,
+    "height": 362,
+    "frames": 12
+  },
+  {
+    "path": "assets/backgrounds/room-a06485018c83.webp",
+    "bytes": 420618,
+    "width": 1920,
+    "height": 1080,
+    "frames": 1
+  },
+  {
+    "path": "assets/backgrounds/room-31067390c115.webp",
+    "bytes": 482730,
+    "width": 1920,
+    "height": 1080,
+    "frames": 1
+  },
+  {
+    "path": "assets/backgrounds/room-b3021664c0ad.webp",
+    "bytes": 792306,
+    "width": 1920,
+    "height": 1080,
+    "frames": 1
+  },
+  {
+    "path": "assets/backgrounds/room-0a56dec702a1.webp",
+    "bytes": 856326,
+    "width": 1920,
+    "height": 1080,
+    "frames": 1
+  },
+  {
+    "path": "assets/backgrounds/room-e633133a4a7a.webp",
+    "bytes": 708666,
+    "width": 1920,
+    "height": 1080,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/client_art-c92c18b5eb33.webp",
+    "bytes": 179628,
+    "width": 1776,
+    "height": 888,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/client_art-9cda785607b1.webp",
+    "bytes": 193256,
+    "width": 1772,
+    "height": 886,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/client_art-2052cf45730a.webp",
+    "bytes": 204442,
+    "width": 1772,
+    "height": 886,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/break_client_art-2d8d3ce5bffa.webp",
+    "bytes": 188658,
+    "width": 1780,
+    "height": 888,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/break_client_art-9ac500a9e9fa.webp",
+    "bytes": 213632,
+    "width": 1772,
+    "height": 886,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/break_client_art-f41c3f2fcb22.webp",
+    "bytes": 703276,
+    "width": 1772,
+    "height": 1772,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/inspector_art-3597c015ade1.webp",
+    "bytes": 176984,
+    "width": 1456,
+    "height": 1086,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/inspector_art-613cf58a5950.webp",
+    "bytes": 185804,
+    "width": 1772,
+    "height": 886,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/inspector_art-b23a253f93a9.webp",
+    "bytes": 187624,
+    "width": 1448,
+    "height": 1086,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/auditor_art-6055dc61712f.webp",
+    "bytes": 287028,
+    "width": 1440,
+    "height": 1080,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/auditor_art-d5bd589e8852.webp",
+    "bytes": 250560,
+    "width": 1772,
+    "height": 886,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/auditor_art-a74a07310c71.webp",
+    "bytes": 272546,
+    "width": 1260,
+    "height": 1244,
+    "frames": 1
+  },
+  {
+    "path": "assets/characters/auditor_art-8785af99b9cb.webp",
+    "bytes": 250282,
+    "width": 1448,
+    "height": 1086,
+    "frames": 1
+  }
+]
