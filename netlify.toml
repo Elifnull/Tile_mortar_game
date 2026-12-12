@@ -36,6 +36,10 @@
   for = "/assets/manifest.json"
   [headers.values]
     Cache-Control = "no-cache"
+[[headers]]
+  for = "/manifest.webmanifest"
+  [headers.values]
+    Cache-Control = "no-cache"
 
 [[headers]]
   for = "/assets/backgrounds/*"

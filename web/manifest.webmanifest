@@ -1,0 +1,35 @@
+{
+  "name": "Tek-Mortar",
+  "short_name": "Tek-Mortar",
+  "description": "A fast-paced tile installation arcade game. Match patterns, repair emergencies and earn client reviews.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": [
+    "fullscreen",
+    "standalone"
+  ],
+  "orientation": "landscape",
+  "background_color": "#28201a",
+  "theme_color": "#28201a",
+  "icons": [
+    {
+      "src": "assets/ui/icon-192-065403c2ef47.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/ui/icon-512-9f6dbdd1c3ba.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/ui/icon-512-9f6dbdd1c3ba.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

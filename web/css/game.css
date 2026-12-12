@@ -43,3 +43,31 @@ html,body{background:#33251e;color:#4e3225}#wrap{box-shadow:0 0 42px #20130dcc}
 @media(pointer:coarse){#pause,#sound,#achBtn,#fullBtn{min-height:30px;min-width:30px}#titleScreen .titleTools button{font-size:max(10px,1cqw);min-height:28px}#titleScreen .btn{min-height:36px}#panel{padding:10px 14px}#sceneCard{max-height:94%;overflow:auto}#scene{padding:8px}#sceneBody{grid-template-columns:minmax(70px,30%) 1fr;gap:12px}#sceneArtWrap{min-height:0}#sceneArt{max-height:33vh;object-fit:contain}#sceneTitle,.sceneTitle{font-size:clamp(18px,3vw,36px)}.sceneText{font-size:clamp(11px,1.5vw,20px)}.reviewBox{padding:7px 10px}#panel p{margin-bottom:7px}#help{font-size:10px}#resultStats{margin-bottom:5px}#scoreForm{margin-top:6px}.webButtons button,.webButtons a,#submitScore{padding:5px 8px}#webResults{margin-top:5px;padding-top:6px}}
 @media(max-width:600px) and (orientation:portrait){#wrap{width:100vw}#titleScreen .btn{min-height:28px;font-size:12px;padding:5px 10px}#titleScreen .titleTools button{min-height:20px;font-size:8px;padding:3px 5px}#titleScreen .subtitle{font-size:9px}#titleScreen .hint{display:none}#loadInfo{font-size:8px}#pause,#sound,#achBtn,#fullBtn{min-height:18px;min-width:20px;padding:1px 3px;font-size:9px}#panel{max-width:95%;width:95%;max-height:100%}#panel h1{font-size:21px}#panel small{font-size:9px;margin:.2em 0}#panel p{font-size:10px}#start{font-size:12px;padding:4px 10px}.webButtons button,.webButtons a,#submitScore{font-size:10px}#resultStats,#scoreForm label,#playerName{font-size:10px}#webResults{font-size:10px}}
 
+
+/* Mobile: landscape gate for phone portrait */
+#rotateHint{position:fixed;inset:0;transform:none;left:0;right:0;top:0;bottom:0;z-index:40;display:grid;place-items:center;background:#1b120c;color:#fff5df;padding:28px;text-align:center;font:400 16px/1.5 system-ui,-apple-system,Segoe UI,Arial,sans-serif;pointer-events:auto}
+#rotateHint .rotateCard{display:grid;gap:14px;justify-items:center;max-width:20em}
+#rotateHint .rotateIcon{display:block;color:#f0b35f;animation:rotateNudge 2.2s ease-in-out infinite}
+#rotateHint strong{font-size:21px;font-weight:800;letter-spacing:-.01em}
+#rotateHint span{opacity:.86}
+@keyframes rotateNudge{0%,45%{transform:rotate(0)}60%,100%{transform:rotate(90deg)}}
+@media(prefers-reduced-motion:reduce){#rotateHint .rotateIcon{animation:none;transform:rotate(90deg)}}
+#pause,#sound,#achBtn,#fullBtn,#titleScreen .btn,#titleScreen .titleTools button,.webButtons button,.webButtons a,#submitScore,#refreshBoard,#closeBoard{touch-action:manipulation}
+
+/* Mobile: stop overscroll bounce and enlarge touch targets */
+html,body{overscroll-behavior:none;-webkit-tap-highlight-color:transparent}
+@media(pointer:coarse){
+ #pause,#sound,#achBtn,#fullBtn{display:inline-flex;align-items:center;justify-content:center}
+ #titleScreen .btn{min-height:48px;padding-inline:1.1em}
+ #titleScreen .titleTools button{min-height:44px;padding-inline:.9em}
+ .webButtons button,.webButtons a,#submitScore,#refreshBoard,#closeBoard,#retryArt,#achClose{min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+ #playerName{min-height:44px}
+}
+
+/* HUD controls: real flex row, so width can never collide with hand-tuned offsets */
+#hudBar{position:absolute;top:2.1%;right:1.1%;z-index:3;display:flex;gap:6px;align-items:flex-start}
+#hudBar #pause,#hudBar #sound,#hudBar #achBtn{position:relative;inset:auto}
+@media(pointer:coarse){
+ #hudBar{gap:16px}
+ #hudBar button::after,#fullBtn::after{content:'';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);min-width:44px;min-height:44px;width:100%;height:100%}
+}
