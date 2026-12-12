@@ -53,3 +53,21 @@ html,body{background:#33251e;color:#4e3225}#wrap{box-shadow:0 0 42px #20130dcc}
 @keyframes rotateNudge{0%,45%{transform:rotate(0)}60%,100%{transform:rotate(90deg)}}
 @media(prefers-reduced-motion:reduce){#rotateHint .rotateIcon{animation:none;transform:rotate(90deg)}}
 #pause,#sound,#achBtn,#fullBtn,#titleScreen .btn,#titleScreen .titleTools button,.webButtons button,.webButtons a,#submitScore,#refreshBoard,#closeBoard{touch-action:manipulation}
+
+/* Mobile: stop overscroll bounce and enlarge touch targets */
+html,body{overscroll-behavior:none;-webkit-tap-highlight-color:transparent}
+@media(pointer:coarse){
+ #pause,#sound,#achBtn,#fullBtn{display:inline-flex;align-items:center;justify-content:center}
+ #titleScreen .btn{min-height:48px;padding-inline:1.1em}
+ #titleScreen .titleTools button{min-height:44px;padding-inline:.9em}
+ .webButtons button,.webButtons a,#submitScore,#refreshBoard,#closeBoard,#retryArt,#achClose{min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+ #playerName{min-height:44px}
+}
+
+/* HUD controls: real flex row, so width can never collide with hand-tuned offsets */
+#hudBar{position:absolute;top:2.1%;right:1.1%;z-index:3;display:flex;gap:6px;align-items:flex-start}
+#hudBar #pause,#hudBar #sound,#hudBar #achBtn{position:relative;inset:auto}
+@media(pointer:coarse){
+ #hudBar{gap:16px}
+ #hudBar button::after,#fullBtn::after{content:'';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);min-width:44px;min-height:44px;width:100%;height:100%}
+}

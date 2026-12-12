@@ -40,3 +40,24 @@ Findings and changes:
 - `touch-action:manipulation` was added to the interface buttons to suppress double-tap zoom delay.
 - Audio needed no change: the AudioContext is created lazily inside `unlockAudio()` on the first sound, which is triggered from a user gesture, and is resumed when suspended. This satisfies iOS autoplay restrictions.
 - Not covered by emulation and still worth checking on hardware: real iOS Safari and Android Chrome, the browser chrome's effect on available height in landscape, home-indicator and notch safe areas, and actual touch accuracy on 39–41px tiles.
+
+## Landscape-only and mobile optimization (2026-12-12)
+
+The gate is now landscape-only on every touch device, not just phones. Tablets are gated too, so iPad portrait shows the rotate prompt rather than a playable-but-unintended portrait layout.
+
+Optimizations added:
+
+- **Immersive start.** Starting a job on a touch device requests fullscreen and then `screen.orientation.lock('landscape')`. This reclaims the height the browser chrome occupies, which is the single biggest win for canvas size on a phone. Both calls fail silently where unsupported, so iPhone Safari (no Fullscreen API) is unaffected and desktop is untouched — the whole routine returns early unless the pointer is coarse.
+- **Installable as a home-screen app.** `manifest.webmanifest` declares `display: fullscreen`, `orientation: landscape`, and the brand colors, with 192px and 512px icons plus a maskable entry. iOS ignores manifest icons, so an `apple-touch-icon` link and the `apple-mobile-web-app-*` meta tags are included as well. Installed, the game launches fullscreen in landscape with no browser chrome at all.
+- **Icons** were drawn to match the game's own tile motif and are content-hashed like the other assets, so they sit correctly under the immutable `assets/ui/*` cache rule. The manifest itself is served `no-cache`, alongside `index.html`.
+- **No overscroll.** `overscroll-behavior:none` and a transparent tap highlight stop iOS rubber-banding and the grey flash during tile drags.
+- **Touch targets.** All four overlay controls now have a 44x44 CSS px effective hit area.
+
+Two problems were found and fixed during this round, both by measurement rather than inspection:
+
+- Enlarging the controls to 44px made them **overlap each other**. They had been placed with hand-tuned percentage offsets (`right: 1.1% / 4.4% / 10.6%`) that take no account of button width, so any width change collides them. They are now a real flex row (`#hudBar`) with a gap, which removes the class of bug rather than retuning the numbers.
+- Enlarging them also pushed the controls over the canvas-drawn `LEVEL 1 / 6` label. The painted size is therefore back to its original 30px and only the *hit area* is expanded, via a centered pseudo-element. Verified with `elementFromPoint` at the four extremes of a 44px box around each control, after starting a job — an earlier version of this check probed while the title screen still covered the controls and produced a false failure.
+
+Final state across six viewports, with the game actually running in the landscape cases: gate correct in all six, zero control overlaps, all four controls passing the 44px hit test, no page errors, and no failed requests other than the expected `501` on `POST /api/runs` from the static test server, which has no functions runtime and confirms the offline fallback.
+
+Not reproducible under emulation and still outstanding: real iOS Safari and Android Chrome, whether `orientation.lock` is honoured on the target Android versions, home-screen install on both platforms, notch and home-indicator safe areas, and touch accuracy on 39-41px tiles.
